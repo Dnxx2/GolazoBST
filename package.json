@@ -1,0 +1,20 @@
+{
+  "name": "golazobst-yield-scheduler",
+  "version": "1.0.0",
+  "description": "GolazoBST — Motor Inteligente de Reservas de Canchas de Fútbol y Yield Management usando Árboles de Intervalos (BST/AVL)",
+  "type": "module",
+  "scripts": {
+    "test": "node tests/test-yield.js",
+    "start": "node server.js"
+  },
+  "keywords": [
+    "interval-tree",
+    "bst",
+    "avl",
+    "yield-management",
+    "scheduling",
+    "algorithms"
+  ],
+  "author": "Universidad",
+  "license": "MIT"
+}
